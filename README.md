@@ -31,5 +31,5 @@ I am a Flutter Developer specialized in building high-quality mobile application
 ---
 
 ## 📫 Contact
-- Portfolio: https://your-link.netlify.app
-- GitHub: https://github.com/mrwan-ahmed
+- Portfolio: https://mrwan-portfolio.netlify.app/
+- GitHub: https://github.com/marosoft13-aikk
