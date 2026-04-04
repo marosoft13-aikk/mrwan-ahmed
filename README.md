@@ -26,7 +26,7 @@ I am a Flutter Developer specialized in building high-quality mobile application
 ---
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mrwan-ahmed&show_icons=true)
+![GitHub stats] https://github.com/marosoft13-aikk
 
 ---
 
